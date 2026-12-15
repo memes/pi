@@ -1,5 +1,5 @@
 FROM alpine:3.25.0 AS ca
-RUN apk --no-cache add ca-certificates-bundle=20260611-r0
+RUN apk --no-cache add ca-certificates-bundle=20261020-r0
 
 FROM scratch
 COPY --from=ca /etc/ssl/certs/ca-certificates.crt /etc/ssl/certs/
